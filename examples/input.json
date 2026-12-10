@@ -1,0 +1,21 @@
+{
+  "k": 2,
+  "records": [
+    {
+      "id": "a",
+      "group": "x"
+    },
+    {
+      "id": "b",
+      "group": "x"
+    },
+    {
+      "id": "c",
+      "group": "y"
+    },
+    {
+      "id": "d",
+      "group": "z"
+    }
+  ]
+}

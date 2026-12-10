@@ -1,0 +1,32 @@
+{
+  "folds": [
+    [
+      {
+        "group": "x",
+        "records": [
+          "a",
+          "b"
+        ]
+      }
+    ],
+    [
+      {
+        "group": "y",
+        "records": [
+          "c"
+        ]
+      },
+      {
+        "group": "z",
+        "records": [
+          "d"
+        ]
+      }
+    ]
+  ],
+  "counts": [
+    2,
+    2
+  ],
+  "imbalance": 0
+}
